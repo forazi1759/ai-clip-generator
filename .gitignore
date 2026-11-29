@@ -7,4 +7,5 @@ temp/
 Release/
 __pycache__/
 *.pyc
+*.spec
 .env
