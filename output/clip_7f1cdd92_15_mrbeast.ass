@@ -1,0 +1,155 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Impact,86,&H0000FFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9.0,6.0,2,40,40,380,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.20,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}OH,{\r} {\c&H0000FFFF}THAT'S{\r} {\c&H0000FFFF}A{\r}
+Dialogue: 0,0:00:00.25,0:00:00.49,Default,,0,0,0,,{\c&H0000FFFF}OH,{\r} {\c&H0000FFFF\fscx115\fscy115}THAT'S{\r} {\c&H0000FFFF}A{\r}
+Dialogue: 0,0:00:00.49,0:00:00.69,Default,,0,0,0,,{\c&H0000FFFF}OH,{\r} {\c&H0000FFFF}THAT'S{\r} {\c&H0000FFFF\fscx115\fscy115}A{\r}
+Dialogue: 0,0:00:00.49,0:00:00.69,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}GUN 🔫{\r} {\c&H0000FFFF}FOR.{\r} {\c&H0000FFFF}I{\r}
+Dialogue: 0,0:00:00.54,0:00:00.74,Default,,0,0,0,,{\c&H0000FFFF}GUN 🔫{\r} {\c&H0000FFFF\fscx115\fscy115}FOR.{\r} {\c&H0000FFFF}I{\r}
+Dialogue: 0,0:00:01.14,0:00:01.34,Default,,0,0,0,,{\c&H0000FFFF}GUN 🔫{\r} {\c&H0000FFFF}FOR.{\r} {\c&H0000FFFF\fscx115\fscy115}I{\r}
+Dialogue: 0,0:00:01.30,0:00:01.50,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}JUST{\r} {\c&H0000FFFF}GOT{\r} {\c&H0000FFFF}SPIKES{\r}
+Dialogue: 0,0:00:01.42,0:00:01.62,Default,,0,0,0,,{\c&H0000FFFF}JUST{\r} {\c&H0000FFFF\fscx115\fscy115}GOT{\r} {\c&H0000FFFF}SPIKES{\r}
+Dialogue: 0,0:00:01.50,0:00:01.84,Default,,0,0,0,,{\c&H0000FFFF}JUST{\r} {\c&H0000FFFF}GOT{\r} {\c&H0000FFFF\fscx115\fscy115}SPIKES{\r}
+Dialogue: 0,0:00:01.84,0:00:02.04,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}RIPPED.{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO,{\r}
+Dialogue: 0,0:00:05.85,0:00:06.25,Default,,0,0,0,,{\c&H0000FFFF}RIPPED.{\r} {\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO,{\r}
+Dialogue: 0,0:00:06.41,0:00:06.61,Default,,0,0,0,,{\c&H0000FFFF}RIPPED.{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO,{\r}
+Dialogue: 0,0:00:06.74,0:00:07.05,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO.{\r}
+Dialogue: 0,0:00:07.05,0:00:07.25,Default,,0,0,0,,{\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO.{\r}
+Dialogue: 0,0:00:07.39,0:00:07.72,Default,,0,0,0,,{\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO.{\r}
+Dialogue: 0,0:00:08.17,0:00:08.57,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}10{\r} {\c&H0000FFFF}AND{\r} {\c&H0000FFFF}A{\r}
+Dialogue: 0,0:00:08.57,0:00:08.81,Default,,0,0,0,,{\c&H0000FFFF}10{\r} {\c&H0000FFFF\fscx115\fscy115}AND{\r} {\c&H0000FFFF}A{\r}
+Dialogue: 0,0:00:08.81,0:00:09.01,Default,,0,0,0,,{\c&H0000FFFF}10{\r} {\c&H0000FFFF}AND{\r} {\c&H0000FFFF\fscx115\fscy115}A{\r}
+Dialogue: 0,0:00:08.81,0:00:09.01,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}HALF{\r} {\c&H0000FFFF}MINUTES,{\r} {\c&H0000FFFF}NO{\r}
+Dialogue: 0,0:00:08.98,0:00:09.18,Default,,0,0,0,,{\c&H0000FFFF}HALF{\r} {\c&H0000FFFF\fscx115\fscy115}MINUTES,{\r} {\c&H0000FFFF}NO{\r}
+Dialogue: 0,0:00:09.17,0:00:09.43,Default,,0,0,0,,{\c&H0000FFFF}HALF{\r} {\c&H0000FFFF}MINUTES,{\r} {\c&H0000FFFF\fscx115\fscy115}NO{\r}
+Dialogue: 0,0:00:09.43,0:00:09.63,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}ONE.{\r} {\c&H0000FFFF}MORE{\r} {\c&H0000FFFF}THAN{\r}
+Dialogue: 0,0:00:09.91,0:00:10.13,Default,,0,0,0,,{\c&H0000FFFF}ONE.{\r} {\c&H0000FFFF\fscx115\fscy115}MORE{\r} {\c&H0000FFFF}THAN{\r}
+Dialogue: 0,0:00:10.13,0:00:10.33,Default,,0,0,0,,{\c&H0000FFFF}ONE.{\r} {\c&H0000FFFF}MORE{\r} {\c&H0000FFFF\fscx115\fscy115}THAN{\r}
+Dialogue: 0,0:00:10.25,0:00:10.45,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}NOT{\r} {\c&H0000FFFF}CHASING{\r} {\c&H0000FFFF}THE{\r}
+Dialogue: 0,0:00:10.45,0:00:10.72,Default,,0,0,0,,{\c&H0000FFFF}NOT{\r} {\c&H0000FFFF\fscx115\fscy115}CHASING{\r} {\c&H0000FFFF}THE{\r}
+Dialogue: 0,0:00:10.72,0:00:10.98,Default,,0,0,0,,{\c&H0000FFFF}NOT{\r} {\c&H0000FFFF}CHASING{\r} {\c&H0000FFFF\fscx115\fscy115}THE{\r}
+Dialogue: 0,0:00:10.98,0:00:11.18,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}OTHER{\r} {\c&H0000FFFF}ROVERS.{\r} {\c&H0000FFFF}I'M{\r}
+Dialogue: 0,0:00:11.15,0:00:11.50,Default,,0,0,0,,{\c&H0000FFFF}OTHER{\r} {\c&H0000FFFF\fscx115\fscy115}ROVERS.{\r} {\c&H0000FFFF}I'M{\r}
+Dialogue: 0,0:00:11.69,0:00:11.89,Default,,0,0,0,,{\c&H0000FFFF}OTHER{\r} {\c&H0000FFFF}ROVERS.{\r} {\c&H0000FFFF\fscx115\fscy115}I'M{\r}
+Dialogue: 0,0:00:11.75,0:00:11.95,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}NOT{\r} {\c&H0000FFFF}FOR{\r} {\c&H0000FFFF}HIM,{\r}
+Dialogue: 0,0:00:11.85,0:00:12.05,Default,,0,0,0,,{\c&H0000FFFF}NOT{\r} {\c&H0000FFFF\fscx115\fscy115}FOR{\r} {\c&H0000FFFF}HIM,{\r}
+Dialogue: 0,0:00:12.03,0:00:12.23,Default,,0,0,0,,{\c&H0000FFFF}NOT{\r} {\c&H0000FFFF}FOR{\r} {\c&H0000FFFF\fscx115\fscy115}HIM,{\r}
+Dialogue: 0,0:00:12.19,0:00:12.39,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}DON'T{\r} {\c&H0000FFFF}FOR.{\r} {\c&H0000FFFF}THEY'RE{\r}
+Dialogue: 0,0:00:12.29,0:00:12.50,Default,,0,0,0,,{\c&H0000FFFF}DON'T{\r} {\c&H0000FFFF\fscx115\fscy115}FOR.{\r} {\c&H0000FFFF}THEY'RE{\r}
+Dialogue: 0,0:00:12.87,0:00:13.25,Default,,0,0,0,,{\c&H0000FFFF}DON'T{\r} {\c&H0000FFFF}FOR.{\r} {\c&H0000FFFF\fscx115\fscy115}THEY'RE{\r}
+Dialogue: 0,0:00:13.25,0:00:13.45,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}ALL{\r} {\c&H0000FFFF}LIGHTING{\r} {\c&H0000FFFF}YOU{\r}
+Dialogue: 0,0:00:13.33,0:00:13.65,Default,,0,0,0,,{\c&H0000FFFF}ALL{\r} {\c&H0000FFFF\fscx115\fscy115}LIGHTING{\r} {\c&H0000FFFF}YOU{\r}
+Dialogue: 0,0:00:13.65,0:00:13.89,Default,,0,0,0,,{\c&H0000FFFF}ALL{\r} {\c&H0000FFFF}LIGHTING{\r} {\c&H0000FFFF\fscx115\fscy115}YOU{\r}
+Dialogue: 0,0:00:13.89,0:00:14.09,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}UP.{\r} {\c&H0000FFFF}YEAH,{\r} {\c&H0000FFFF}THIS{\r}
+Dialogue: 0,0:00:14.13,0:00:14.35,Default,,0,0,0,,{\c&H0000FFFF}UP.{\r} {\c&H0000FFFF\fscx115\fscy115}YEAH,{\r} {\c&H0000FFFF}THIS{\r}
+Dialogue: 0,0:00:14.41,0:00:14.74,Default,,0,0,0,,{\c&H0000FFFF}UP.{\r} {\c&H0000FFFF}YEAH,{\r} {\c&H0000FFFF\fscx115\fscy115}THIS{\r}
+Dialogue: 0,0:00:14.74,0:00:14.94,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}IS{\r} {\c&H0000FFFF}LIKE{\r} {\c&H0000FFFF}FOUR{\r}
+Dialogue: 0,0:00:14.85,0:00:15.07,Default,,0,0,0,,{\c&H0000FFFF}IS{\r} {\c&H0000FFFF\fscx115\fscy115}LIKE{\r} {\c&H0000FFFF}FOUR{\r}
+Dialogue: 0,0:00:15.07,0:00:15.35,Default,,0,0,0,,{\c&H0000FFFF}IS{\r} {\c&H0000FFFF}LIKE{\r} {\c&H0000FFFF\fscx115\fscy115}FOUR{\r}
+Dialogue: 0,0:00:15.35,0:00:15.61,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}STARS{\r} {\c&H0000FFFF}IS{\r} {\c&H0000FFFF}DIFFICULT.{\r}
+Dialogue: 0,0:00:15.61,0:00:15.85,Default,,0,0,0,,{\c&H0000FFFF}STARS{\r} {\c&H0000FFFF\fscx115\fscy115}IS{\r} {\c&H0000FFFF}DIFFICULT.{\r}
+Dialogue: 0,0:00:15.85,0:00:16.37,Default,,0,0,0,,{\c&H0000FFFF}STARS{\r} {\c&H0000FFFF}IS{\r} {\c&H0000FFFF\fscx115\fscy115}DIFFICULT.{\r}
+Dialogue: 0,0:00:16.93,0:00:17.13,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}WELL,{\r} {\c&H0000FFFF}SCREW{\r} {\c&H0000FFFF}IT,{\r}
+Dialogue: 0,0:00:17.19,0:00:17.43,Default,,0,0,0,,{\c&H0000FFFF}WELL,{\r} {\c&H0000FFFF\fscx115\fscy115}SCREW{\r} {\c&H0000FFFF}IT,{\r}
+Dialogue: 0,0:00:17.43,0:00:17.63,Default,,0,0,0,,{\c&H0000FFFF}WELL,{\r} {\c&H0000FFFF}SCREW{\r} {\c&H0000FFFF\fscx115\fscy115}IT,{\r}
+Dialogue: 0,0:00:17.57,0:00:17.77,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}YOU{\r} {\c&H0000FFFF}MIGHT{\r} {\c&H0000FFFF}AS{\r}
+Dialogue: 0,0:00:17.63,0:00:17.83,Default,,0,0,0,,{\c&H0000FFFF}YOU{\r} {\c&H0000FFFF\fscx115\fscy115}MIGHT{\r} {\c&H0000FFFF}AS{\r}
+Dialogue: 0,0:00:17.74,0:00:17.94,Default,,0,0,0,,{\c&H0000FFFF}YOU{\r} {\c&H0000FFFF}MIGHT{\r} {\c&H0000FFFF\fscx115\fscy115}AS{\r}
+Dialogue: 0,0:00:17.85,0:00:18.05,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}WELL{\r} {\c&H0000FFFF}ROB{\r} {\c&H0000FFFF}THIS{\r}
+Dialogue: 0,0:00:17.91,0:00:18.13,Default,,0,0,0,,{\c&H0000FFFF}WELL{\r} {\c&H0000FFFF\fscx115\fscy115}ROB{\r} {\c&H0000FFFF}THIS{\r}
+Dialogue: 0,0:00:18.13,0:00:18.33,Default,,0,0,0,,{\c&H0000FFFF}WELL{\r} {\c&H0000FFFF}ROB{\r} {\c&H0000FFFF\fscx115\fscy115}THIS{\r}
+Dialogue: 0,0:00:18.29,0:00:18.49,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}BANK{\r} {\c&H0000FFFF}RIGHT{\r} {\c&H0000FFFF}HERE.{\r}
+Dialogue: 0,0:00:18.48,0:00:18.68,Default,,0,0,0,,{\c&H0000FFFF}BANK{\r} {\c&H0000FFFF\fscx115\fscy115}RIGHT{\r} {\c&H0000FFFF}HERE.{\r}
+Dialogue: 0,0:00:18.67,0:00:18.89,Default,,0,0,0,,{\c&H0000FFFF}BANK{\r} {\c&H0000FFFF}RIGHT{\r} {\c&H0000FFFF\fscx115\fscy115}HERE.{\r}
+Dialogue: 0,0:00:19.11,0:00:19.31,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}YOU{\r} {\c&H0000FFFF}GOT{\r} {\c&H0000FFFF}NOTHING{\r}
+Dialogue: 0,0:00:19.19,0:00:19.39,Default,,0,0,0,,{\c&H0000FFFF}YOU{\r} {\c&H0000FFFF\fscx115\fscy115}GOT{\r} {\c&H0000FFFF}NOTHING{\r}
+Dialogue: 0,0:00:19.31,0:00:19.57,Default,,0,0,0,,{\c&H0000FFFF}YOU{\r} {\c&H0000FFFF}GOT{\r} {\c&H0000FFFF\fscx115\fscy115}NOTHING{\r}
+Dialogue: 0,0:00:19.57,0:00:19.77,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}ELSE{\r} {\c&H0000FFFF}TO{\r} {\c&H0000FFFF}LIVE{\r}
+Dialogue: 0,0:00:19.77,0:00:19.97,Default,,0,0,0,,{\c&H0000FFFF}ELSE{\r} {\c&H0000FFFF\fscx115\fscy115}TO{\r} {\c&H0000FFFF}LIVE{\r}
+Dialogue: 0,0:00:19.95,0:00:20.15,Default,,0,0,0,,{\c&H0000FFFF}ELSE{\r} {\c&H0000FFFF}TO{\r} {\c&H0000FFFF\fscx115\fscy115}LIVE{\r}
+Dialogue: 0,0:00:20.07,0:00:20.29,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}FOR.{\r} {\c&H0000FFFF}THAT'S{\r} {\c&H0000FFFF}A{\r}
+Dialogue: 0,0:00:20.57,0:00:20.81,Default,,0,0,0,,{\c&H0000FFFF}FOR.{\r} {\c&H0000FFFF\fscx115\fscy115}THAT'S{\r} {\c&H0000FFFF}A{\r}
+Dialogue: 0,0:00:20.81,0:00:21.01,Default,,0,0,0,,{\c&H0000FFFF}FOR.{\r} {\c&H0000FFFF}THAT'S{\r} {\c&H0000FFFF\fscx115\fscy115}A{\r}
+Dialogue: 0,0:00:20.81,0:00:21.33,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}TERRIBLE{\r} {\c&H0000FFFF}IDEA. 💡{\r} {\c&H0000FFFF}OH,{\r}
+Dialogue: 0,0:00:21.33,0:00:21.77,Default,,0,0,0,,{\c&H0000FFFF}TERRIBLE{\r} {\c&H0000FFFF\fscx115\fscy115}IDEA. 💡{\r} {\c&H0000FFFF}OH,{\r}
+Dialogue: 0,0:00:22.41,0:00:22.63,Default,,0,0,0,,{\c&H0000FFFF}TERRIBLE{\r} {\c&H0000FFFF}IDEA. 💡{\r} {\c&H0000FFFF\fscx115\fscy115}OH,{\r}
+Dialogue: 0,0:00:22.72,0:00:22.92,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}HE{\r} {\c&H0000FFFF}HAS{\r} {\c&H0000FFFF}A{\r}
+Dialogue: 0,0:00:22.79,0:00:22.99,Default,,0,0,0,,{\c&H0000FFFF}HE{\r} {\c&H0000FFFF\fscx115\fscy115}HAS{\r} {\c&H0000FFFF}A{\r}
+Dialogue: 0,0:00:22.91,0:00:23.11,Default,,0,0,0,,{\c&H0000FFFF}HE{\r} {\c&H0000FFFF}HAS{\r} {\c&H0000FFFF\fscx115\fscy115}A{\r}
+Dialogue: 0,0:00:23.05,0:00:23.31,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}SHOTGUN.{\r} {\c&H0000FFFF}I{\r} {\c&H0000FFFF}KNOW,{\r}
+Dialogue: 0,0:00:24.29,0:00:24.53,Default,,0,0,0,,{\c&H0000FFFF}SHOTGUN.{\r} {\c&H0000FFFF\fscx115\fscy115}I{\r} {\c&H0000FFFF}KNOW,{\r}
+Dialogue: 0,0:00:24.53,0:00:24.95,Default,,0,0,0,,{\c&H0000FFFF}SHOTGUN.{\r} {\c&H0000FFFF}I{\r} {\c&H0000FFFF\fscx115\fscy115}KNOW,{\r}
+Dialogue: 0,0:00:25.35,0:00:25.55,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}THESE{\r} {\c&H0000FFFF}COPS{\r} {\c&H0000FFFF}ARE{\r}
+Dialogue: 0,0:00:25.50,0:00:25.72,Default,,0,0,0,,{\c&H0000FFFF}THESE{\r} {\c&H0000FFFF\fscx115\fscy115}COPS{\r} {\c&H0000FFFF}ARE{\r}
+Dialogue: 0,0:00:25.72,0:00:25.98,Default,,0,0,0,,{\c&H0000FFFF}THESE{\r} {\c&H0000FFFF}COPS{\r} {\c&H0000FFFF\fscx115\fscy115}ARE{\r}
+Dialogue: 0,0:00:25.98,0:00:26.31,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}WILD.{\r} {\c&H0000FFFF}OH,{\r} {\c&H0000FFFF}BRO,{\r}
+Dialogue: 0,0:00:28.86,0:00:29.06,Default,,0,0,0,,{\c&H0000FFFF}WILD.{\r} {\c&H0000FFFF\fscx115\fscy115}OH,{\r} {\c&H0000FFFF}BRO,{\r}
+Dialogue: 0,0:00:29.18,0:00:29.49,Default,,0,0,0,,{\c&H0000FFFF}WILD.{\r} {\c&H0000FFFF}OH,{\r} {\c&H0000FFFF\fscx115\fscy115}BRO,{\r}
+Dialogue: 0,0:00:29.60,0:00:29.80,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}THEY'RE{\r} {\c&H0000FFFF}GONNA{\r} {\c&H0000FFFF}KILL 💀{\r}
+Dialogue: 0,0:00:29.64,0:00:29.84,Default,,0,0,0,,{\c&H0000FFFF}THEY'RE{\r} {\c&H0000FFFF\fscx115\fscy115}GONNA{\r} {\c&H0000FFFF}KILL 💀{\r}
+Dialogue: 0,0:00:29.80,0:00:30.00,Default,,0,0,0,,{\c&H0000FFFF}THEY'RE{\r} {\c&H0000FFFF}GONNA{\r} {\c&H0000FFFF\fscx115\fscy115}KILL 💀{\r}
+Dialogue: 0,0:00:29.99,0:00:30.20,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}YOU.{\r} {\c&H0000FFFF}YEAH,{\r} {\c&H0000FFFF}I'M{\r}
+Dialogue: 0,0:00:30.60,0:00:30.80,Default,,0,0,0,,{\c&H0000FFFF}YOU.{\r} {\c&H0000FFFF\fscx115\fscy115}YEAH,{\r} {\c&H0000FFFF}I'M{\r}
+Dialogue: 0,0:00:30.78,0:00:30.98,Default,,0,0,0,,{\c&H0000FFFF}YOU.{\r} {\c&H0000FFFF}YEAH,{\r} {\c&H0000FFFF\fscx115\fscy115}I'M{\r}
+Dialogue: 0,0:00:30.86,0:00:31.06,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}GOOD.{\r} {\c&H0000FFFF}DO{\r} {\c&H0000FFFF}YOU{\r}
+Dialogue: 0,0:00:31.18,0:00:31.38,Default,,0,0,0,,{\c&H0000FFFF}GOOD.{\r} {\c&H0000FFFF\fscx115\fscy115}DO{\r} {\c&H0000FFFF}YOU{\r}
+Dialogue: 0,0:00:31.25,0:00:31.44,Default,,0,0,0,,{\c&H0000FFFF}GOOD.{\r} {\c&H0000FFFF}DO{\r} {\c&H0000FFFF\fscx115\fscy115}YOU{\r}
+Dialogue: 0,0:00:31.26,0:00:31.46,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}HAVE{\r} {\c&H0000FFFF}ANY{\r} {\c&H0000FFFF}MORE{\r}
+Dialogue: 0,0:00:31.36,0:00:31.56,Default,,0,0,0,,{\c&H0000FFFF}HAVE{\r} {\c&H0000FFFF\fscx115\fscy115}ANY{\r} {\c&H0000FFFF}MORE{\r}
+Dialogue: 0,0:00:31.44,0:00:31.64,Default,,0,0,0,,{\c&H0000FFFF}HAVE{\r} {\c&H0000FFFF}ANY{\r} {\c&H0000FFFF\fscx115\fscy115}MORE{\r}
+Dialogue: 0,0:00:31.60,0:00:31.86,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}ZOMBIES?{\r} {\c&H0000FFFF}ONE{\r} {\c&H0000FFFF}MORE.{\r}
+Dialogue: 0,0:00:32.52,0:00:32.88,Default,,0,0,0,,{\c&H0000FFFF}ZOMBIES?{\r} {\c&H0000FFFF\fscx115\fscy115}ONE{\r} {\c&H0000FFFF}MORE.{\r}
+Dialogue: 0,0:00:32.88,0:00:33.10,Default,,0,0,0,,{\c&H0000FFFF}ZOMBIES?{\r} {\c&H0000FFFF}ONE{\r} {\c&H0000FFFF\fscx115\fscy115}MORE.{\r}
+Dialogue: 0,0:00:33.26,0:00:33.46,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}ONE{\r} {\c&H0000FFFF}MORE.{\r} {\c&H0000FFFF}WE{\r}
+Dialogue: 0,0:00:33.42,0:00:33.62,Default,,0,0,0,,{\c&H0000FFFF}ONE{\r} {\c&H0000FFFF\fscx115\fscy115}MORE.{\r} {\c&H0000FFFF}WE{\r}
+Dialogue: 0,0:00:33.42,0:00:33.62,Default,,0,0,0,,{\c&H0000FFFF}ONE{\r} {\c&H0000FFFF}MORE.{\r} {\c&H0000FFFF\fscx115\fscy115}WE{\r}
+Dialogue: 0,0:00:33.42,0:00:33.62,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}LOST{\r} {\c&H0000FFFF}ONE.{\r} {\c&H0000FFFF}AND{\r}
+Dialogue: 0,0:00:33.60,0:00:33.80,Default,,0,0,0,,{\c&H0000FFFF}LOST{\r} {\c&H0000FFFF\fscx115\fscy115}ONE.{\r} {\c&H0000FFFF}AND{\r}
+Dialogue: 0,0:00:34.75,0:00:34.95,Default,,0,0,0,,{\c&H0000FFFF}LOST{\r} {\c&H0000FFFF}ONE.{\r} {\c&H0000FFFF\fscx115\fscy115}AND{\r}
+Dialogue: 0,0:00:34.75,0:00:34.95,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}THIS{\r} {\c&H0000FFFF}VAN{\r} {\c&H0000FFFF}IS{\r}
+Dialogue: 0,0:00:34.92,0:00:35.30,Default,,0,0,0,,{\c&H0000FFFF}THIS{\r} {\c&H0000FFFF\fscx115\fscy115}VAN{\r} {\c&H0000FFFF}IS{\r}
+Dialogue: 0,0:00:35.30,0:00:35.50,Default,,0,0,0,,{\c&H0000FFFF}THIS{\r} {\c&H0000FFFF}VAN{\r} {\c&H0000FFFF\fscx115\fscy115}IS{\r}
+Dialogue: 0,0:00:35.42,0:00:35.68,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}ALMOST{\r} {\c&H0000FFFF}DONE{\r} {\c&H0000FFFF}FOR.{\r}
+Dialogue: 0,0:00:35.68,0:00:35.88,Default,,0,0,0,,{\c&H0000FFFF}ALMOST{\r} {\c&H0000FFFF\fscx115\fscy115}DONE{\r} {\c&H0000FFFF}FOR.{\r}
+Dialogue: 0,0:00:35.84,0:00:36.04,Default,,0,0,0,,{\c&H0000FFFF}ALMOST{\r} {\c&H0000FFFF}DONE{\r} {\c&H0000FFFF\fscx115\fscy115}FOR.{\r}
+Dialogue: 0,0:00:36.14,0:00:36.34,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO,{\r}
+Dialogue: 0,0:00:36.40,0:00:36.60,Default,,0,0,0,,{\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO,{\r}
+Dialogue: 0,0:00:36.58,0:00:37.06,Default,,0,0,0,,{\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO,{\r}
+Dialogue: 0,0:00:37.06,0:00:37.26,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO,{\r}
+Dialogue: 0,0:00:37.25,0:00:37.49,Default,,0,0,0,,{\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO,{\r}
+Dialogue: 0,0:00:37.73,0:00:37.93,Default,,0,0,0,,{\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO,{\r}
+Dialogue: 0,0:00:37.80,0:00:38.00,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO,{\r}
+Dialogue: 0,0:00:38.12,0:00:38.40,Default,,0,0,0,,{\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO,{\r}
+Dialogue: 0,0:00:38.56,0:00:39.06,Default,,0,0,0,,{\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO,{\r}
+Dialogue: 0,0:00:39.20,0:00:39.40,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO.{\r}
+Dialogue: 0,0:00:39.20,0:00:39.40,Default,,0,0,0,,{\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO,{\r} {\c&H0000FFFF}NO.{\r}
+Dialogue: 0,0:00:39.38,0:00:39.64,Default,,0,0,0,,{\c&H0000FFFF}NO,{\r} {\c&H0000FFFF}NO,{\r} {\c&H0000FFFF\fscx115\fscy115}NO.{\r}
+Dialogue: 0,0:00:40.85,0:00:41.22,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}THAT'S{\r} {\c&H0000FFFF}A{\r} {\c&H0000FFFF}PULL.{\r}
+Dialogue: 0,0:00:41.22,0:00:41.42,Default,,0,0,0,,{\c&H0000FFFF}THAT'S{\r} {\c&H0000FFFF\fscx115\fscy115}A{\r} {\c&H0000FFFF}PULL.{\r}
+Dialogue: 0,0:00:41.24,0:00:41.44,Default,,0,0,0,,{\c&H0000FFFF}THAT'S{\r} {\c&H0000FFFF}A{\r} {\c&H0000FFFF\fscx115\fscy115}PULL.{\r}
+Dialogue: 0,0:00:41.83,0:00:42.03,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}THAT'S{\r} {\c&H0000FFFF}HOW{\r} {\c&H0000FFFF}IT{\r}
+Dialogue: 0,0:00:42.03,0:00:42.23,Default,,0,0,0,,{\c&H0000FFFF}THAT'S{\r} {\c&H0000FFFF\fscx115\fscy115}HOW{\r} {\c&H0000FFFF}IT{\r}
+Dialogue: 0,0:00:42.19,0:00:42.39,Default,,0,0,0,,{\c&H0000FFFF}THAT'S{\r} {\c&H0000FFFF}HOW{\r} {\c&H0000FFFF\fscx115\fscy115}IT{\r}
+Dialogue: 0,0:00:42.29,0:00:42.49,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}REALLY{\r} {\c&H0000FFFF}IS.{\r} {\c&H0000FFFF}I'M{\r}
+Dialogue: 0,0:00:42.41,0:00:42.61,Default,,0,0,0,,{\c&H0000FFFF}REALLY{\r} {\c&H0000FFFF\fscx115\fscy115}IS.{\r} {\c&H0000FFFF}I'M{\r}
+Dialogue: 0,0:00:42.53,0:00:42.73,Default,,0,0,0,,{\c&H0000FFFF}REALLY{\r} {\c&H0000FFFF}IS.{\r} {\c&H0000FFFF\fscx115\fscy115}I'M{\r}
+Dialogue: 0,0:00:42.65,0:00:42.85,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}JUST{\r} {\c&H0000FFFF}DEAD. 💀{\r} {\c&H0000FFFF}I'M{\r}
+Dialogue: 0,0:00:42.74,0:00:42.94,Default,,0,0,0,,{\c&H0000FFFF}JUST{\r} {\c&H0000FFFF\fscx115\fscy115}DEAD. 💀{\r} {\c&H0000FFFF}I'M{\r}
+Dialogue: 0,0:00:43.13,0:00:43.50,Default,,0,0,0,,{\c&H0000FFFF}JUST{\r} {\c&H0000FFFF}DEAD. 💀{\r} {\c&H0000FFFF\fscx115\fscy115}I'M{\r}
+Dialogue: 0,0:00:43.50,0:00:43.70,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}GOING{\r} {\c&H0000FFFF}TO{\r} {\c&H0000FFFF}DIE.{\r}
+Dialogue: 0,0:00:43.50,0:00:43.70,Default,,0,0,0,,{\c&H0000FFFF}GOING{\r} {\c&H0000FFFF\fscx115\fscy115}TO{\r} {\c&H0000FFFF}DIE.{\r}
+Dialogue: 0,0:00:43.53,0:00:43.73,Default,,0,0,0,,{\c&H0000FFFF}GOING{\r} {\c&H0000FFFF}TO{\r} {\c&H0000FFFF\fscx115\fscy115}DIE.{\r}
+Dialogue: 0,0:00:44.05,0:00:44.41,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}I'M{\r} {\c&H0000FFFF}GOING{\r} {\c&H0000FFFF}TO{\r}
+Dialogue: 0,0:00:44.41,0:00:44.61,Default,,0,0,0,,{\c&H0000FFFF}I'M{\r} {\c&H0000FFFF\fscx115\fscy115}GOING{\r} {\c&H0000FFFF}TO{\r}
+Dialogue: 0,0:00:44.43,0:00:44.63,Default,,0,0,0,,{\c&H0000FFFF}I'M{\r} {\c&H0000FFFF}GOING{\r} {\c&H0000FFFF\fscx115\fscy115}TO{\r}
+Dialogue: 0,0:00:44.43,0:00:44.63,Default,,0,0,0,,{\c&H0000FFFF\fscx115\fscy115}DIE.{\r} {\c&H0000FFFF}GO,{\r}
+Dialogue: 0,0:00:44.83,0:00:45.07,Default,,0,0,0,,{\c&H0000FFFF}DIE.{\r} {\c&H0000FFFF\fscx115\fscy115}GO,{\r}

@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  openshorts-engine:
+    build: .
+    container_name: openshorts_app
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./uploads:/app/uploads
+      - ./outputs:/app/outputs
+    restart: always
